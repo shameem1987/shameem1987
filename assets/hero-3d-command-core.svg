@@ -1,193 +1,183 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="100%" height="100%" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="400" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="55%" stop-color="#091324"/>
-      <stop offset="100%" stop-color="#071a33"/>
+    <linearGradient id="bgSilk" x1="0" y1="0" x2="1200" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040710"/>
+      <stop offset="55%" stop-color="#081226"/>
+      <stop offset="100%" stop-color="#06142d"/>
     </linearGradient>
-    <radialGradient id="cyanAura" cx="76%" cy="48%" r="36%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
-      <stop offset="45%" stop-color="#0a66c2" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    <radialGradient id="sapphireHalo" cx="76%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#0a66c2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#040710" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="violetAura" cx="18%" cy="18%" r="40%">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    <radialGradient id="goldWarmth" cx="74%" cy="32%" r="28%">
+      <stop offset="0%" stop-color="#e8c574" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#040710" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="titleGrad" x1="60" y1="100" x2="620" y2="180" gradientUnits="userSpaceOnUse">
+    <linearGradient id="platinumText" x1="60" y1="90" x2="620" y2="170" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="65%" stop-color="#e0f2fe"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#e8c574"/>
     </linearGradient>
-    <linearGradient id="pedestalTop" x1="780" y1="275" x2="1050" y2="335" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="100%" stop-color="#0b1322"/>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#e8c574"/>
+      <stop offset="100%" stop-color="#a16207"/>
     </linearGradient>
-    <linearGradient id="crystalTop" x1="870" y1="115" x2="965" y2="215" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a5f3fc"/>
-      <stop offset="50%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#0a66c2"/>
-    </linearGradient>
-    <linearGradient id="crystalLeft" x1="860" y1="150" x2="915" y2="245" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.95"/>
-    </linearGradient>
-    <linearGradient id="crystalRight" x1="915" y1="150" x2="975" y2="245" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95"/>
-    </linearGradient>
-    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="platinumStroke" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="55%" stop-color="#94a3b8"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <linearGradient id="crystalTop" x1="880" y1="110" x2="975" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0a66c2"/>
+    </linearGradient>
+    <linearGradient id="crystalLeft" x1="870" y1="150" x2="925" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#172554" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="crystalRight" x1="925" y1="150" x2="985" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0b1322" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="luxeGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
 
-  <!-- Background & Ambient Nebulas -->
-  <rect width="1200" height="400" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="400" rx="18" fill="url(#cyanAura)"/>
-  <rect width="1200" height="400" rx="18" fill="url(#violetAura)"/>
-  <rect x="1" y="1" width="1198" height="398" rx="17" stroke="#1e3a5f" stroke-opacity="0.7" stroke-width="1.5"/>
+  <!-- Midnight Obsidian Silk Frame -->
+  <rect width="1200" height="440" rx="20" fill="url(#bgSilk)"/>
+  <rect width="1200" height="440" rx="20" fill="url(#sapphireHalo)"/>
+  <rect width="1200" height="440" rx="20" fill="url(#goldWarmth)"/>
+  <rect x="1" y="1" width="1198" height="438" rx="19" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
 
-  <!-- 3D Perspective Floor Grid -->
-  <g stroke="#22d3ee" stroke-opacity="0.11" stroke-width="1">
-    <line x1="0" y1="320" x2="1200" y2="320"/>
-    <line x1="0" y1="345" x2="1200" y2="345"/>
-    <line x1="0" y1="375" x2="1200" y2="375"/>
-    <line x1="150" y1="400" x2="480" y2="285"/>
-    <line x1="360" y1="400" x2="550" y2="285"/>
-    <line x1="600" y1="400" x2="620" y2="285"/>
-    <line x1="840" y1="400" x2="700" y2="285"/>
-    <line x1="1060" y1="400" x2="770" y2="285"/>
+  <!-- Whisper-Fine Architectural Gallery Grid -->
+  <g stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1">
+    <line x1="0" y1="350" x2="1200" y2="350"/>
+    <line x1="0" y1="382" x2="1200" y2="382"/>
+    <line x1="0" y1="415" x2="1200" y2="415"/>
+    <line x1="120" y1="440" x2="480" y2="310"/>
+    <line x1="360" y1="440" x2="570" y2="310"/>
+    <line x1="600" y1="440" x2="640" y2="310"/>
+    <line x1="860" y1="440" x2="720" y2="310"/>
+    <line x1="1100" y1="440" x2="800" y2="310"/>
   </g>
 
-  <!-- Subtle Parallax Star Particles -->
-  <g fill="#67e8f9">
-    <circle cx="95" cy="52" r="1.5" opacity="0.5"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="310" cy="40" r="1.8" opacity="0.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="590" cy="64" r="1.4" opacity="0.5"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="715" cy="110" r="2" opacity="0.7"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
-    <circle cx="1115" cy="72" r="1.8" opacity="0.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.4s" repeatCount="indefinite"/></circle>
-    <circle cx="1145" cy="245" r="1.4" opacity="0.5"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+  <!-- Ambient Star Motes -->
+  <g fill="#f8fafc">
+    <circle cx="90" cy="48" r="1.4" opacity="0.4"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="4.2s" repeatCount="indefinite"/></circle>
+    <circle cx="340" cy="36" r="1.6" opacity="0.5"><animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="54" r="1.5" opacity="0.45"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="4.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1125" cy="64" r="1.8" fill="#e8c574" opacity="0.65"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1150" cy="270" r="1.4" fill="#38bdf8" opacity="0.5"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.1s" repeatCount="indefinite"/></circle>
   </g>
 
-  <!-- LEFT: Executive & 3D Studio Copy -->
-  <g transform="translate(58, 56)">
-    <!-- Live Pill -->
-    <rect x="0" y="0" width="335" height="28" rx="14" fill="#0b172a" stroke="#22d3ee" stroke-opacity="0.45"/>
-    <circle cx="18" cy="14" r="4.5" fill="#10b981">
-      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  <!-- LEFT: Executive Identity & Hairline Glass KPI Deck -->
+  <g transform="translate(56, 52)">
+    <rect x="0" y="0" width="380" height="30" rx="15" fill="#091222" stroke="#e8c574" stroke-opacity="0.45"/>
+    <circle cx="18" cy="15" r="4" fill="#e8c574">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="32" y="18.5" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#67e8f9">3D WEB ARCHITECT · AI ENGINEERING LEADER</text>
+    <text x="32" y="19.5" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6" fill="#fef08a">3D WEB ARCHITECT  ·  AI ENGINEERING LEADER</text>
 
-    <!-- Main Name -->
-    <text x="0" y="92" font-family="Segoe UI, Inter, sans-serif" font-size="56" font-weight="900" letter-spacing="-1" fill="url(#titleGrad)">Shameem Akhtar</text>
+    <text x="0" y="96" font-family="Segoe UI, Inter, sans-serif" font-size="58" font-weight="900" letter-spacing="-1.2" fill="url(#platinumText)">Shameem Akhtar</text>
 
-    <!-- Subtitle -->
-    <text x="0" y="130" font-family="Segoe UI, Inter, sans-serif" font-size="18.5" font-weight="600" fill="#cbd5e1">
-      Extreme-Craft 3D Websites for Any Business · $50M+ ARR Cloud-Native SaaS
+    <text x="0" y="134" font-family="Segoe UI, Inter, sans-serif" font-size="18.5" font-weight="600" fill="#e2e8f0">
+      Bespoke 360° 3D Websites for Any Business  ·  $50M+ ARR Cloud SaaS
     </text>
-    <text x="0" y="158" font-family="Consolas, JetBrains Mono, monospace" font-size="13.5" fill="#7dd3fc">
-      Three.js / R3F / WebGL / GLSL  ·  LangGraph / RAG  ·  16+ Years Distributed Delivery
+    <text x="0" y="162" font-family="Consolas, JetBrains Mono, monospace" font-size="13.5" fill="#7dd3fc">
+      Three.js · React Three Fiber · GLSL  |  LangGraph · RAG  |  16+ Years (India &amp; US)
     </text>
 
-    <!-- 3D KPI Pills -->
-    <g transform="translate(0, 192)">
-      <rect x="0" y="0" width="142" height="58" rx="12" fill="#0c172b" stroke="#22d3ee" stroke-opacity="0.4"/>
-      <text x="16" y="25" font-family="Segoe UI, sans-serif" font-size="19" font-weight="800" fill="#22d3ee">360° 3D</text>
-      <text x="16" y="44" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">WebGL Experiences</text>
+    <!-- 4 Luxury Hairline Glass KPI Tiles -->
+    <g transform="translate(0, 198)">
+      <rect x="0" y="0" width="146" height="66" rx="12" fill="#081121" stroke="#e8c574" stroke-opacity="0.42"/>
+      <text x="16" y="29" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#e8c574">360° 3D</text>
+      <text x="16" y="49" font-family="Segoe UI, sans-serif" font-size="11" fill="#cbd5e1">Interactive WebGL</text>
 
-      <rect x="156" y="0" width="142" height="58" rx="12" fill="#0c172b" stroke="#0a66c2" stroke-opacity="0.6"/>
-      <text x="172" y="25" font-family="Segoe UI, sans-serif" font-size="19" font-weight="800" fill="#60a5fa">$50M+ ARR</text>
-      <text x="172" y="44" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">99.9% Prod SLA</text>
+      <rect x="160" y="0" width="146" height="66" rx="12" fill="#081121" stroke="#38bdf8" stroke-opacity="0.4"/>
+      <text x="176" y="29" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#38bdf8">$50M+ ARR</text>
+      <text x="176" y="49" font-family="Segoe UI, sans-serif" font-size="11" fill="#cbd5e1">99.9% Prod SLA</text>
 
-      <rect x="312" y="0" width="142" height="58" rx="12" fill="#0c172b" stroke="#10b981" stroke-opacity="0.5"/>
-      <text x="328" y="25" font-family="Segoe UI, sans-serif" font-size="19" font-weight="800" fill="#34d399">-40% QA</text>
-      <text x="328" y="44" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">LangGraph Self-Heal</text>
+      <rect x="320" y="0" width="146" height="66" rx="12" fill="#081121" stroke="#10b981" stroke-opacity="0.4"/>
+      <text x="336" y="29" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#34d399">-40% QA</text>
+      <text x="336" y="49" font-family="Segoe UI, sans-serif" font-size="11" fill="#cbd5e1">LangGraph Agent</text>
 
-      <rect x="468" y="0" width="142" height="58" rx="12" fill="#0c172b" stroke="#8b5cf6" stroke-opacity="0.55"/>
-      <text x="484" y="25" font-family="Segoe UI, sans-serif" font-size="19" font-weight="800" fill="#c4b5fd">100+ Tools</text>
-      <text x="484" y="44" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">SwissUtils AI Suite</text>
+      <rect x="480" y="0" width="146" height="66" rx="12" fill="#081121" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text x="496" y="29" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">18+ Repos</text>
+      <text x="496" y="49" font-family="Segoe UI, sans-serif" font-size="11" fill="#cbd5e1">AI · Cloud · SwissUtils</text>
     </g>
+
+    <text x="0" y="302" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">
+      🏆 Thales Australia Annual Gala Award   ·   🌟 3× GEP Kudos   ·   📖 Author: The AI Engineering Lead Playbook
+    </text>
   </g>
 
-  <!-- RIGHT: Isometric 3D Shameem Command Core -->
-  <g transform="translate(20, 10)">
-    <!-- Ground Halo Ring -->
-    <ellipse cx="920" cy="312" rx="145" ry="44" fill="#0a66c2" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- RIGHT: Luxury 3D Shameem Command Core Sculpture -->
+  <g transform="translate(26, 20)">
+    <!-- Concentric Gallery Compass Floor Halos -->
+    <ellipse cx="920" cy="330" rx="165" ry="48" fill="#0a66c2" fill-opacity="0.10" stroke="#e8c574" stroke-opacity="0.42" stroke-width="1.2"/>
+    <ellipse cx="920" cy="330" rx="198" ry="58" fill="none" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1"/>
 
-    <!-- Octagonal Base Pedestal (3D Extrusion) -->
-    <polygon points="815,305 920,270 1025,305 920,342" fill="url(#pedestalTop)" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
-    <polygon points="815,305 920,342 920,358 815,321" fill="#09111f" stroke="#1e293b"/>
-    <polygon points="1025,305 920,342 920,358 1025,321" fill="#0f1b2e" stroke="#1e293b"/>
+    <!-- Octagonal Titanium Base Plinth -->
+    <polygon points="815,320 920,284 1025,320 920,358" fill="#0f172a" stroke="url(#platinumStroke)" stroke-opacity="0.45" stroke-width="1.2"/>
+    <polygon points="815,320 920,358 920,375 815,337" fill="#070d18" stroke="#1e293b"/>
+    <polygon points="1025,320 920,358 920,375 1025,337" fill="#0c1526" stroke="#1e293b"/>
+    <polygon points="846,310 920,285 994,310 920,336" fill="none" stroke="url(#goldStroke)" stroke-width="2" filter="url(#luxeGlow)"/>
 
-    <!-- Emissive Cyan Energy Collar -->
-    <polygon points="845,296 920,271 995,296 920,322" fill="none" stroke="#22d3ee" stroke-width="2.5" filter="url(#glow)">
-      <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite"/>
-    </polygon>
+    <!-- Back Flanking Monolith Towers -->
+    <g opacity="0.9">
+      <polygon points="834,285 850,279 850,196 834,202" fill="#0b1322" stroke="#94a3b8" stroke-opacity="0.35"/>
+      <polygon points="850,279 866,285 866,202 850,196" fill="#132038" stroke="#94a3b8" stroke-opacity="0.25"/>
+      <polygon points="834,202 850,196 866,202 850,208" fill="#38bdf8" filter="url(#luxeGlow)"/>
 
-    <!-- 4 Flanking Career Monolith Pillars -->
-    <!-- Back Left -->
-    <g opacity="0.88">
-      <polygon points="835,270 851,264 851,184 835,190" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <polygon points="851,264 867,270 867,190 851,184" fill="#162238" stroke="#38bdf8" stroke-opacity="0.35"/>
-      <polygon points="835,190 851,184 867,190 851,196" fill="#22d3ee" filter="url(#glow)"/>
-    </g>
-    <!-- Back Right -->
-    <g opacity="0.88">
-      <polygon points="973,270 989,264 989,170 973,176" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <polygon points="989,264 1005,270 1005,176 989,170" fill="#162238" stroke="#38bdf8" stroke-opacity="0.35"/>
-      <polygon points="973,176 989,170 1005,176 989,182" fill="#22d3ee" filter="url(#glow)"/>
+      <polygon points="974,285 990,279 990,182 974,188" fill="#0b1322" stroke="#94a3b8" stroke-opacity="0.35"/>
+      <polygon points="990,279 1006,285 1006,188 990,182" fill="#132038" stroke="#94a3b8" stroke-opacity="0.25"/>
+      <polygon points="974,188 990,182 1006,188 990,194" fill="#e8c574" filter="url(#luxeGlow)"/>
     </g>
 
-    <!-- Orbital Halo Ring (Back Arc) -->
-    <path d="M 790 198 A 132 38 0 0 1 1050 198" stroke="url(#chrome)" stroke-width="4.5" stroke-opacity="0.65" fill="none"/>
+    <!-- Counter-Tilted Champagne Gold Gyroscope Ring (Back) -->
+    <ellipse cx="920" cy="204" rx="142" ry="42" transform="rotate(-14 920 204)" stroke="url(#goldStroke)" stroke-width="2" stroke-opacity="0.55" fill="none"/>
 
-    <!-- Levitating 3D Sapphire AI Core Crystal -->
+    <!-- Levitating 3D Sapphire Crystal Core -->
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-10; 0,0" dur="4s" repeatCount="indefinite"/>
-      <polygon points="920,108 972,148 920,175 868,148" fill="url(#crystalTop)" stroke="#a5f3fc" stroke-width="1.2"/>
-      <polygon points="868,148 920,175 920,250 868,212" fill="url(#crystalLeft)" stroke="#38bdf8" stroke-width="1"/>
-      <polygon points="972,148 920,175 920,250 972,212" fill="url(#crystalRight)" stroke="#38bdf8" stroke-width="1"/>
-      <!-- Inner Plasma Pulse -->
-      <polygon points="920,148 938,180 920,210 902,180" fill="#67e8f9" opacity="0.7" filter="url(#glow)">
-        <animate attributeName="opacity" values="0.35;0.9;0.35" dur="2.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-11; 0,0" dur="4.2s" repeatCount="indefinite"/>
+      <polygon points="920,112 974,154 920,182 866,154" fill="url(#crystalTop)" stroke="#e0f2fe" stroke-width="1.2"/>
+      <polygon points="866,154 920,182 920,258 866,218" fill="url(#crystalLeft)" stroke="#38bdf8" stroke-width="1"/>
+      <polygon points="974,154 920,182 920,258 974,218" fill="url(#crystalRight)" stroke="#38bdf8" stroke-width="1"/>
+      <polygon points="920,152 938,186 920,218 902,186" fill="#bae6fd" opacity="0.65" filter="url(#luxeGlow)">
+        <animate attributeName="opacity" values="0.3;0.88;0.3" dur="2.5s" repeatCount="indefinite"/>
       </polygon>
     </g>
 
-    <!-- Orbital Halo Ring (Front Arc) + Animated Data Satellite -->
-    <path id="frontOrbit" d="M 790 198 A 132 38 0 0 0 1050 198" stroke="url(#chrome)" stroke-width="5.5" fill="none" filter="url(#glow)"/>
-    <circle r="5.5" fill="#22d3ee" filter="url(#glow)">
-      <animateMotion dur="5s" repeatCount="indefinite" path="M 790 198 A 132 38 0 1 0 1050 198 A 132 38 0 1 0 790 198"/>
+    <!-- Liquid Platinum Orbital Halo + Orbiting Global Delivery Satellites -->
+    <ellipse cx="920" cy="204" rx="134" ry="38" transform="rotate(11 920 204)" stroke="url(#platinumStroke)" stroke-width="3" fill="none" filter="url(#luxeGlow)"/>
+    <circle r="5" fill="#e8c574" filter="url(#luxeGlow)">
+      <animateMotion dur="5.8s" repeatCount="indefinite" path="M 786 204 A 134 38 11 1 0 1054 204 A 134 38 11 1 0 786 204"/>
     </circle>
-    <circle r="4" fill="#8b5cf6" filter="url(#glow)">
-      <animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M 790 198 A 132 38 0 1 0 1050 198 A 132 38 0 1 0 790 198"/>
+    <circle r="4.5" fill="#38bdf8" filter="url(#luxeGlow)">
+      <animateMotion dur="5.8s" begin="2.9s" repeatCount="indefinite" path="M 786 204 A 134 38 11 1 0 1054 204 A 134 38 11 1 0 786 204"/>
     </circle>
 
-    <!-- SA Crown Monogram Floating Above Crystal -->
+    <!-- SA Brushed Platinum Crown Monogram -->
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3.5s" repeatCount="indefinite"/>
-      <rect x="886" y="42" width="68" height="42" rx="10" fill="#091324" stroke="url(#chrome)" stroke-width="2" filter="url(#glow)"/>
-      <text x="920" y="71" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="23" font-weight="900" letter-spacing="1" fill="#ffffff">SA</text>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3.6s" repeatCount="indefinite"/>
+      <rect x="884" y="38" width="72" height="44" rx="11" fill="#070e1b" stroke="url(#goldStroke)" stroke-width="1.8" filter="url(#luxeGlow)"/>
+      <text x="920" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="24" font-weight="900" letter-spacing="1" fill="#ffffff">SA</text>
     </g>
 
-    <!-- Front Left & Right Career Monoliths -->
+    <!-- Front Monolith Towers -->
     <g>
-      <polygon points="818,288 836,282 836,214 818,220" fill="#0c1526" stroke="#38bdf8" stroke-opacity="0.55"/>
-      <polygon points="836,282 854,288 854,220 836,214" fill="#17253e" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <polygon points="818,220 836,214 854,220 836,226" fill="#22d3ee" filter="url(#glow)"/>
-    </g>
-    <g>
-      <polygon points="988,288 1006,282 1006,204 988,210" fill="#0c1526" stroke="#38bdf8" stroke-opacity="0.55"/>
-      <polygon points="1006,282 1024,288 1024,210 1006,204" fill="#17253e" stroke="#38bdf8" stroke-opacity="0.45"/>
-      <polygon points="988,210 1006,204 1024,210 1006,216" fill="#22d3ee" filter="url(#glow)"/>
+      <polygon points="816,302 834,296 834,224 816,230" fill="#09111f" stroke="#94a3b8" stroke-opacity="0.4"/>
+      <polygon points="834,296 852,302 852,230 834,224" fill="#132138" stroke="#94a3b8" stroke-opacity="0.3"/>
+      <polygon points="816,230 834,224 852,230 834,236" fill="#e8c574" filter="url(#luxeGlow)"/>
+
+      <polygon points="988,302 1006,296 1006,214 988,220" fill="#09111f" stroke="#94a3b8" stroke-opacity="0.4"/>
+      <polygon points="1006,296 1024,302 1024,220 1006,214" fill="#132138" stroke="#94a3b8" stroke-opacity="0.3"/>
+      <polygon points="988,220 1006,214 1024,220 1006,226" fill="#38bdf8" filter="url(#luxeGlow)"/>
     </g>
   </g>
 </svg>

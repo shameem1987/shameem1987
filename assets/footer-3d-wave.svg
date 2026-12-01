@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="100%" height="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 125" width="100%" height="100%" fill="none">
   <defs>
-    <linearGradient id="footBg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="50%" stop-color="#0a162b"/>
-      <stop offset="100%" stop-color="#050811"/>
+    <linearGradient id="footBg" x1="0" y1="0" x2="1200" y2="125" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#040710"/>
+      <stop offset="50%" stop-color="#0a152a"/>
+      <stop offset="100%" stop-color="#040710"/>
     </linearGradient>
-    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="lineGold" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0a66c2" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#22d3ee" stop-opacity="0.8"/>
-      <stop offset="70%" stop-color="#8b5cf6" stop-opacity="0.8"/>
+      <stop offset="30%" stop-color="#e8c574" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#38bdf8" stop-opacity="0.85"/>
       <stop offset="100%" stop-color="#0a66c2" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="120" rx="14" fill="url(#footBg)" stroke="#1e2d48"/>
-  <path d="M 0 36 Q 300 6, 600 36 T 1200 36" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
-  <path d="M 0 88 Q 300 112, 600 84 T 1200 88" stroke="url(#lineGrad)" stroke-width="1.5" stroke-opacity="0.55" fill="none"/>
-  <text x="600" y="64" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="700" letter-spacing="1.6" fill="#e2e8f0">
-    CRAFTING 360° 3D WEB EXPERIENCES &amp; AI-NATIVE ENGINEERING PLATFORMS
+  <rect width="1200" height="125" rx="16" fill="url(#footBg)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <path d="M 0 38 Q 300 8, 600 38 T 1200 38" stroke="url(#lineGold)" stroke-width="1.8" fill="none"/>
+  <path d="M 0 92 Q 300 116, 600 88 T 1200 92" stroke="url(#lineGold)" stroke-width="1.2" stroke-opacity="0.55" fill="none"/>
+  <circle r="4" fill="#e8c574">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 0 38 Q 300 8, 600 38 T 1200 38"/>
+  </circle>
+  <text x="600" y="67" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.2" fill="#f1f5f9">
+    SHAMEEM AKHTAR  ·  360° 3D WEB EXPERIENCES &amp; AI-NATIVE ENGINEERING PLATFORMS
   </text>
 </svg>

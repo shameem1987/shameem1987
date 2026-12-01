@@ -1,4 +1,4 @@
-<!-- ============ 3D COMMAND CORE HERO ============ -->
+<!-- ============ 3D COMMAND CORE MONUMENT HERO ============ -->
 <div align="center">
 
 <a href="https://shameem-3d-portfolio.vercel.app">
@@ -7,139 +7,137 @@
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1300&color=22D3EE&center=true&vCenter=true&width=820&lines=360%C2%B0+Interactive+3D+Websites+%E2%80%A2+Three.js+%2B+R3F+%2B+GLSL+Shaders;Enterprise+SaaS+Engineering+Leader+%7C+USD+50M%2B+ARR+%7C+99.9%25+SLA;Agentic+AI+%E2%80%A2+LangGraph+Self-Healing+QA+(-40%25+Regression+Effort);Creator+of+SwissUtils+(100%2B+Tools)+%26+The+AI+Engineering+Lead+Playbook" alt="Typing SVG" />
+<a href="https://shameem-3d-portfolio.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1400&color=E8C574&center=true&vCenter=true&width=840&lines=360%C2%B0+Interactive+3D+Websites+for+Any+Business+%E2%80%A2+Three.js+%2B+R3F+%2B+GLSL;Enterprise+SaaS+Engineering+Leader+%7C+USD+50M%2B+ARR+%7C+99.9%25+Availability;Agentic+AI+%E2%80%A2+LangGraph+%E2%80%A2+Self-Healing+QA+(-40%25+Regression+Effort);Creator+of+SwissUtils+(100%2B+Tools)+%26+The+AI+Engineering+Lead+Playbook" alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![3D Portfolio](https://img.shields.io/badge/Launch_3D_Portfolio-360%C2%B0_WebGL_Studio-22D3EE?style=for-the-badge&logo=threedotjs&logoColor=070B12)](https://shameem-3d-portfolio.vercel.app)
+[![3D Portfolio](https://img.shields.io/badge/Launch_3D_Portfolio-360%C2%B0_Experience-E8C574?style=for-the-badge&logo=threedotjs&logoColor=040710)](https://shameem-3d-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-shameemakhtar1987-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shameemakhtar1987/)
 [![SwissUtils](https://img.shields.io/badge/SwissUtils-100%2B_AI_Tools-0284C7?style=for-the-badge&logo=sparkles&logoColor=white)](https://swissutils.com/)
-[![Blog](https://img.shields.io/badge/Leadership_Blog-World_Leadership_Forum-8B5CF6?style=for-the-badge&logo=readthedocs&logoColor=white)](https://www.theworldleadershipforum.org/shameem-akhtar)
-![Profile Views](https://komarev.com/ghpvc/?username=shameem1987&style=for-the-badge&color=0D172A&labelColor=0A66C2)
+[![Blog](https://img.shields.io/badge/World_Leadership_Forum-Articles-0D172A?style=for-the-badge&logo=readthedocs&logoColor=E8C574)](https://www.theworldleadershipforum.org/shameem-akhtar)
+![Profile Views](https://komarev.com/ghpvc/?username=shameem1987&style=for-the-badge&color=081226&labelColor=050811)
 
 </div>
 
 ---
 
-## 🌐 Interactive 3D Web Studio & Signature Creations
+## ✦ Bespoke 3D Websites Built For Any Business
 
-> **Looking for a mind-blowing 3D website for your brand, product, or enterprise?**  
-> I design and engineer **60 FPS interactive WebGL / Three.js worlds** — from **3D E-Commerce Product Configurators** and **Real Estate Spatial Twins** to **Enterprise SaaS Digital Twins** and **Custom GLSL Brand Portals**.
+> **I design and engineer 60 FPS interactive WebGL / Three.js worlds** that turn ordinary websites into unforgettable spatial experiences — combining architectural luxury, real-time shaders, and enterprise-grade performance.
 
 <div align="center">
   <a href="https://shameem-3d-portfolio.vercel.app">
-    <img src="./assets/showcase-3d-studio.svg" alt="3D Websites Studio, SwissUtils, Self-Healing QA Agent & AI Lead Playbook" width="100%" />
+    <img src="./assets/3d-worlds-gallery.svg" alt="3D Websites Built For Any Business — Configurator, Real Estate, SaaS Twin, Brand Portal" width="100%" />
   </a>
 </div>
 
 ---
 
-## 👋 Executive Leadership & Engineering DNA
+## ⚡ Unified Engineering Architecture
 
-I lead distributed engineering teams building **enterprise-scale, cloud-native SaaS platforms** and **high-craft 3D web experiences** — combining technical architecture with AI-assisted SDLC to amplify engineering judgment, velocity, and quality.
+<div align="center">
+  <img src="./assets/architecture-matrix.svg" alt="Unified Engineering Architecture: Agentic AI, Cloud Spine & 3D WebGL Studio" width="100%" />
+</div>
 
-- 🧊 **3D Web Design & WebGL Engineering:** Real-time **Three.js / React Three Fiber / GLSL** worlds with Draco-compressed `.glb` pipelines, refractive glass PBR shaders, and adaptive 60 FPS mobile performance
-- 🚀 **Enterprise Cloud Scale:** Leading **8 distributed engineers across India & the US** at **GEP Worldwide**, powering a **USD 50M+ ARR** Supply Chain Planning platform at **99.9% production availability** (`20k+` workloads)
-- 🤖 **Agentic AI & Self-Healing QA:** Shipped a **LangChain + LangGraph + RAG** Playwright self-healing test agent cutting regression testing effort by **~40%**, and rolled out **Claude Code, GPT-5 & Gemini** (`+30%` productivity, `80 hrs/week` saved)
-- 🧰 **Founder & Author:** Built **[SwissUtils](https://swissutils.com/)** (`100+` AI developer productivity tools) and authored ***The AI Engineering Lead Playbook***
+---
+
+## 🚀 Open-Source AI, Cloud & Leadership Suite
+
+Explore production-focused architectures, agentic frameworks, and engineering governance toolkits across my public repositories:
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🤖 Agentic AI &amp; FinOps</h3>
+      <ul>
+        <li><a href="https://github.com/shameem1987/langgraph-agentic-workflows"><b>langgraph-agentic-workflows</b></a><br/><sub>Router, tool-loop &amp; HITL patterns</sub></li>
+        <li><a href="https://github.com/shameem1987/agent-gateway"><b>agent-gateway</b></a><br/><sub>Zero-trust tool policy, injection guard &amp; audit log</sub></li>
+        <li><a href="https://github.com/shameem1987/agentops-lite"><b>agentops-lite</b></a> ★<br/><sub>Agent tracing, loop detection &amp; CI regression gate</sub></li>
+        <li><a href="https://github.com/shameem1987/llm-cost-router"><b>llm-cost-router</b></a> ★<br/><sub>Cost-aware LLM routing, verification &amp; budgets</sub></li>
+        <li><a href="https://github.com/shameem1987/supply-chain-anomaly-agent"><b>supply-chain-anomaly-agent</b></a> ★<br/><sub>Root-cause investigation &amp; human-approved actions</sub></li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧪 AI-SDLC &amp; Quality</h3>
+      <ul>
+        <li><a href="https://github.com/shameem1987/self-healing-playwright-agent"><b>self-healing-playwright-agent</b></a><br/><sub>Self-healing UI locators + LLM audit trail</sub></li>
+        <li><a href="https://github.com/shameem1987/ai-evals-starter-kit"><b>ai-evals-starter-kit</b></a><br/><sub>LLM evaluation harness &amp; CI quality gates</sub></li>
+        <li><a href="https://github.com/shameem1987/ai-pr-review-agent"><b>ai-pr-review-agent</b></a><br/><sub>Automated GitHub Action PR architecture reviewer</sub></li>
+        <li><a href="https://github.com/shameem1987/sre-incident-agent"><b>sre-incident-agent</b></a><br/><sub>Service-graph root-cause ranking &amp; post-mortems</sub></li>
+        <li><a href="https://github.com/shameem1987/legacy-modernizer-agent"><b>legacy-modernizer-agent</b></a><br/><sub>Static C# dependency cycles &amp; migration waves</sub></li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🧭 Cloud &amp; Leadership</h3>
+      <ul>
+        <li><a href="https://github.com/shameem1987/ai-engineering-lead-playbook"><b>ai-engineering-lead-playbook</b></a><br/><sub>Checklists &amp; templates for AI-native teams</sub></li>
+        <li><a href="https://github.com/shameem1987/engineering-manager-handbook"><b>engineering-manager-handbook</b></a><br/><sub>Hiring, 1:1s &amp; distributed ops across India &amp; US</sub></li>
+        <li><a href="https://github.com/shameem1987/ai-sdlc-adoption-toolkit"><b>ai-sdlc-adoption-toolkit</b></a><br/><sub>Roadmap, policy, metrics &amp; Gen-AI ROI calculator</sub></li>
+        <li><a href="https://github.com/shameem1987/dora-metrics-dashboard"><b>dora-metrics-dashboard</b></a><br/><sub>Deployment frequency, lead time &amp; MTTR telemetry</sub></li>
+        <li><a href="https://github.com/shameem1987/kafka-databricks-streaming-reference"><b>kafka-databricks-streaming</b></a><br/><sub>Kafka → Spark Structured Streaming on Databricks</sub></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  Also check out <a href="https://swissutils.com/"><b>SwissUtils.com</b></a> (100+ AI Developer Productivity Tools) &amp; <a href="https://github.com/shameem1987/architecture-knowledge-agent"><b>architecture-knowledge-agent</b></a> (cited ADR Q&amp;A with abstention &amp; evals).
+</p>
 
 ---
 
 ## 🪐 16+ Years Career Constellation
 
 <div align="center">
-  <img src="./assets/career-3d-timeline.svg" alt="16+ Years Career Constellation: L&T, Thales/LTIMindtree, CitiusTech, Mastek, GEP" width="100%" />
+  <img src="./assets/career-3d-timeline.svg" alt="Career Constellation: L&T Infotech, Thales/LTIMindtree, CitiusTech, Mastek, GEP Worldwide" width="100%" />
 </div>
 
 <details>
-<summary><b>Click to expand detailed role impact & metrics</b></summary>
+<summary><b>Expand Detailed Executive Impact &amp; Credentials</b></summary>
 
-| Period | Role & Organization | Measured Impact |
+| Period | Role &amp; Company | Measured Impact |
 |---|---|---|
-| **2019 – Present** | **Engineering Leader / Sr. Engineering Manager** · *GEP Worldwide (India & US)* | Own architecture, hiring, governance & production for **$50M+ ARR** SaaS (`99.9%` SLA); `+25%` delivery cadence, `-20%` infra cost, `-30%` sprint slippage, `-40%` regression effort via LangGraph Playwright agent |
-| **2018 – 2019** | **Senior Analyst** · *Mastek* | Delivered **100+ releases** across 2 retail engagements (`+30%` efficiency, `-20%` cycle time); reviewed 40 designs & mentored 18 developers |
-| **2016 – 2018** | **Technical Lead** · *CitiusTech* | Owned architecture for healthcare data platform; drove test automation coverage to **90%+** and mentored 8 engineers |
-| **2012 – 2016** | **Sr. Software Engineer (ATC)** · *LTIMindtree onsite w/ Thales (AU & SG)* | Delivered 10+ mission-critical Air Traffic Management apps; recipient of the rare **Thales Australia Annual Gala Award** |
-| **2010 – 2012** | **Software Engineer** · *L&T Infotech Ltd.* | Built 16 enterprise N-tier & cloud apps (C#, ASP.NET MVC, Web API, SQL Server, Azure, Ada) across 30+ customers |
+| **2019 – Present** | **Engineering Leader / Sr. Engineering Manager** · *GEP Worldwide (India &amp; US)* | Own architecture, hiring, governance &amp; production for **$50M+ ARR** SaaS (`99.9%` SLA, `20k+` workloads); `+25%` delivery cadence, `-20%` infra cost, `-30%` sprint slippage, `-40%` regression effort via LangGraph Playwright agent |
+| **2018 – 2019** | **Senior Analyst** · *Mastek* | Delivered **100+ releases** across 2 retail clients (`+30%` efficiency, `-20%` cycle time); reviewed 40 solution designs &amp; mentored 18 developers |
+| **2016 – 2018** | **Technical Lead** · *CitiusTech* | Owned technical architecture for healthcare data platform; drove test automation coverage to **90%+** and mentored 8 engineers |
+| **2012 – 2016** | **Sr. Software Engineer (ATC)** · *LTIMindtree onsite w/ Thales (AU &amp; SG)* | Delivered 10+ mission-critical Air Traffic Management apps; recipient of the rare **Thales Australia Annual Gala Award** |
+| **2010 – 2012** | **Software Engineer** · *L&amp;T Infotech Ltd.* | Built 16 enterprise applications (C#, ASP.NET MVC, Web API, SQL Server, Azure, Ada) across 30+ customers |
+
+- 🏆 **Awards:** Annual Gala Award (Thales Australia) · GEP Kudos (3×) · Certificate of Appreciation
+- 📜 **Certifications:** LangGraph Certification · AI Evals For Everyone · Prompt Engineering for Everyone · AI Tools · ISTQB Foundation Level
+- 🎓 **Education:** B.Tech, Electrical, Electronics &amp; Communications Engineering — *Dr. A.P.J. Abdul Kalam Technical University*
 
 </details>
 
 ---
 
-## 🛠️ Architecture, 3D Web & AI Stack
+## 📊 Live GitHub Telemetry
 
 <div align="center">
 
-**3D WebGL & Interactive Frontends**
-
-![Three.js](https://img.shields.io/badge/Three.js-070B12?style=for-the-badge&logo=threedotjs&logoColor=22D3EE)
-![React Three Fiber](https://img.shields.io/badge/React_Three_Fiber-0A1628?style=for-the-badge&logo=react&logoColor=22D3EE)
-![Next.js](https://img.shields.io/badge/Next.js_15-070B12?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0A66C2?style=for-the-badge&logo=typescript&logoColor=white)
-![GLSL Shaders](https://img.shields.io/badge/GLSL_Shaders-8B5CF6?style=for-the-badge&logo=webgl&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP_%2B_Lenis-0D172A?style=for-the-badge&logo=greensock&logoColor=10B981)
-
-**Agentic AI & LLM Engineering**
-
-![LangChain](https://img.shields.io/badge/LangChain-070B12?style=for-the-badge&logo=langchain&logoColor=22D3EE)
-![LangGraph](https://img.shields.io/badge/LangGraph-0A66C2?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-8B5CF6?style=for-the-badge)
-![Claude Code](https://img.shields.io/badge/Claude_Code-0D172A?style=for-the-badge&logo=anthropic&logoColor=22D3EE)
-![GPT-5](https://img.shields.io/badge/GPT--5-070B12?style=for-the-badge&logo=openai&logoColor=10B981)
-![Gemini](https://img.shields.io/badge/Gemini-0A66C2?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-**Cloud, Data & Quality Engineering**
-
-![Python](https://img.shields.io/badge/Python-0A66C2?style=for-the-badge&logo=python&logoColor=22D3EE)
-![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-0D172A?style=for-the-badge&logo=databricks&logoColor=22D3EE)
-![Kafka](https://img.shields.io/badge/Kafka-070B12?style=for-the-badge&logo=apachekafka&logoColor=22D3EE)
-![MongoDB](https://img.shields.io/badge/MongoDB-063727?style=for-the-badge&logo=mongodb&logoColor=10B981)
-![Playwright](https://img.shields.io/badge/Playwright-0D172A?style=for-the-badge&logo=playwright&logoColor=10B981)
-
-</div>
-
----
-
-## 🏆 Recognition, Certifications & Education
-
-- 🏆 **Annual Gala Award — Thales Australia** *(rare contractor honor for onsite ATC delivery)*
-- 🌟 **GEP Kudos (3×)** & **Certificate of Appreciation**
-- 📜 **Certifications:** LangGraph Certification · AI Evals For Everyone · Prompt Engineering for Everyone · AI Tools · ISTQB Foundation Level
-- 🎓 **B.Tech, Electrical, Electronics & Communications Engineering** — *Dr. A.P.J. Abdul Kalam Technical University*
-
----
-
-## 📊 GitHub Activity & Telemetry
-
-<div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=shameem1987&show_icons=true&count_private=true&bg_color=070B12&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1&border_color=1E3A5F" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shameem1987&layout=compact&bg_color=070B12&title_color=22D3EE&text_color=CBD5E1&border_color=1E3A5F" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=shameem1987&show_icons=true&count_private=true&bg_color=050812&title_color=E8C574&icon_color=38BDF8&text_color=E2E8F0&border_color=1E2D48" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shameem1987&layout=compact&bg_color=050812&title_color=E8C574&text_color=E2E8F0&border_color=1E2D48" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=shameem1987&background=070B12&border=1E3A5F&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" height="165" />
+<img src="https://streak-stats.demolab.com?user=shameem1987&background=050812&border=1E2D48&ring=E8C574&fire=38BDF8&currStreakLabel=E8C574&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" height="165" />
 
 </div>
 
 ---
 
-## 💬 Let's Build Something Extraordinary
-
-Whether you're hiring an **AI-Native Engineering Leader** for distributed cloud SaaS or commissioning an **unforgettable 3D website for your business**, let's connect:
+## 💬 Let's Build Something Unmatched
 
 <div align="center">
 
-[![3D Portfolio](https://img.shields.io/badge/Explore_3D_Portfolio-shameem--3d--portfolio-22D3EE?style=for-the-badge&logo=threedotjs&logoColor=070B12)](https://shameem-3d-portfolio.vercel.app)
+[![3D Portfolio](https://img.shields.io/badge/Experience_3D_Portfolio-shameem--3d--portfolio-E8C574?style=for-the-badge&logo=threedotjs&logoColor=040710)](https://shameem-3d-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shameemakhtar1987/)
 [![Email](https://img.shields.io/badge/Email-shameem.akht87%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shameem.akht87@gmail.com)
 
 <br/>
 
-<img src="./assets/footer-3d-wave.svg" alt="Crafting 360° 3D Web Experiences & AI-Native Platforms" width="100%" />
+<img src="./assets/footer-3d-wave.svg" alt="Shameem Akhtar — 360° 3D Web Experiences & AI-Native Engineering Platforms" width="100%" />
 
 </div>

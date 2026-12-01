@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="100%" height="100%" fill="none">
   <defs>
-    <linearGradient id="railGrad" x1="80" y1="90" x2="1120" y2="90" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8b5cf6"/>
-      <stop offset="28%" stop-color="#f59e0b"/>
+    <linearGradient id="railGrad" x1="80" y1="92" x2="1120" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="28%" stop-color="#e8c574"/>
       <stop offset="52%" stop-color="#10b981"/>
       <stop offset="76%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#e8c574"/>
     </linearGradient>
     <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="4" result="b"/>
@@ -13,65 +13,58 @@
     </filter>
   </defs>
 
-  <rect width="1200" height="220" rx="16" fill="#070b14" stroke="#1e2d48" stroke-width="1.5"/>
+  <rect width="1200" height="225" rx="18" fill="#050812" stroke="#ffffff" stroke-opacity="0.12"/>
 
-  <!-- Spline Constellation Path -->
-  <path id="careerPath" d="M 110 92 C 240 50, 290 130, 360 92 C 440 50, 520 130, 600 92 C 690 50, 770 130, 845 92 C 930 50, 1010 115, 1085 88" stroke="url(#railGrad)" stroke-width="3" stroke-dasharray="8 6" fill="none"/>
+  <path d="M 110 92 C 240 52, 290 132, 360 92 C 440 52, 520 132, 600 92 C 690 52, 770 132, 845 92 C 930 52, 1010 118, 1085 88" stroke="url(#railGrad)" stroke-width="2.6" stroke-dasharray="7 5" fill="none"/>
 
-  <!-- Animated Signal Pulse Traveling Along Career Spline -->
-  <circle r="6" fill="#ffffff" filter="url(#dotGlow)">
-    <animateMotion dur="5.5s" repeatCount="indefinite" path="M 110 92 C 240 50, 290 130, 360 92 C 440 50, 520 130, 600 92 C 690 50, 770 130, 845 92 C 930 50, 1010 115, 1085 88"/>
+  <circle r="5.5" fill="#fef08a" filter="url(#dotGlow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 110 92 C 240 52, 290 132, 360 92 C 440 52, 520 132, 600 92 C 690 52, 770 132, 845 92 C 930 52, 1010 118, 1085 88"/>
   </circle>
 
-  <!-- Station 1: L&T Infotech -->
   <g transform="translate(110, 92)">
-    <circle r="13" fill="#17102e" stroke="#8b5cf6" stroke-width="2.5"/>
-    <circle r="5" fill="#8b5cf6" filter="url(#dotGlow)"/>
-    <text x="0" y="-26" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#c4b5fd">2010–2012</text>
+    <circle r="13" fill="#17102e" stroke="#a78bfa" stroke-width="2.2"/>
+    <circle r="4.5" fill="#a78bfa" filter="url(#dotGlow)"/>
+    <text x="0" y="-26" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#ddd6fe">2010–2012</text>
     <text x="0" y="34" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#ffffff">L&amp;T Infotech</text>
     <text x="0" y="52" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">16 Enterprise Apps</text>
-    <text x="0" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#c4b5fd">C# · Azure · N-Tier</text>
+    <text x="0" y="69" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#c4b5fd">C# · Azure · N-Tier</text>
   </g>
 
-  <!-- Station 2: LTIMindtree / Thales -->
   <g transform="translate(360, 92)">
-    <circle r="13" fill="#261907" stroke="#f59e0b" stroke-width="2.5"/>
-    <circle r="5" fill="#f59e0b" filter="url(#dotGlow)"/>
-    <text x="0" y="-26" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#fcd34d">2012–2016</text>
+    <circle r="13" fill="#211808" stroke="#e8c574" stroke-width="2.2"/>
+    <circle r="4.5" fill="#e8c574" filter="url(#dotGlow)"/>
+    <text x="0" y="-26" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#fef08a">2012–2016</text>
     <text x="0" y="34" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Thales / LTIMindtree</text>
     <text x="0" y="52" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">ATC Systems (AU &amp; SG)</text>
-    <text x="0" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#fbbf24">★ Annual Gala Award</text>
+    <text x="0" y="69" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#e8c574">★ Annual Gala Award</text>
   </g>
 
-  <!-- Station 3: CitiusTech -->
   <g transform="translate(600, 92)">
-    <circle r="13" fill="#07241b" stroke="#10b981" stroke-width="2.5"/>
-    <circle r="5" fill="#10b981" filter="url(#dotGlow)"/>
+    <circle r="13" fill="#07241b" stroke="#10b981" stroke-width="2.2"/>
+    <circle r="4.5" fill="#10b981" filter="url(#dotGlow)"/>
     <text x="0" y="-26" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#6ee7b7">2016–2018</text>
     <text x="0" y="34" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#ffffff">CitiusTech</text>
     <text x="0" y="52" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">Healthcare Tech Lead</text>
-    <text x="0" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#34d399">90%+ Automation</text>
+    <text x="0" y="69" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#34d399">90%+ Automation</text>
   </g>
 
-  <!-- Station 4: Mastek -->
   <g transform="translate(845, 92)">
-    <circle r="13" fill="#0b1f36" stroke="#38bdf8" stroke-width="2.5"/>
-    <circle r="5" fill="#38bdf8" filter="url(#dotGlow)"/>
+    <circle r="13" fill="#0b1f36" stroke="#38bdf8" stroke-width="2.2"/>
+    <circle r="4.5" fill="#38bdf8" filter="url(#dotGlow)"/>
     <text x="0" y="-26" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#7dd3fc">2018–2019</text>
     <text x="0" y="34" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Mastek</text>
     <text x="0" y="52" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#94a3b8">Senior Analyst · Retail</text>
-    <text x="0" y="68" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#38bdf8">100+ Releases · +30%</text>
+    <text x="0" y="69" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#38bdf8">100+ Releases · +30%</text>
   </g>
 
-  <!-- Station 5: GEP Worldwide -->
   <g transform="translate(1085, 88)">
-    <circle r="16" fill="#072b38" stroke="#22d3ee" stroke-width="3">
-      <animate attributeName="r" values="14;18;14" dur="2.2s" repeatCount="indefinite"/>
+    <circle r="16" fill="#1a150a" stroke="#e8c574" stroke-width="2.6">
+      <animate attributeName="r" values="14;18;14" dur="2.5s" repeatCount="indefinite"/>
     </circle>
-    <circle r="6" fill="#22d3ee" filter="url(#dotGlow)"/>
-    <text x="0" y="-28" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#67e8f9">2019–NOW</text>
-    <text x="0" y="38" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#22d3ee">GEP Worldwide</text>
+    <circle r="5.5" fill="#e8c574" filter="url(#dotGlow)"/>
+    <text x="0" y="-28" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#fef08a">2019–NOW</text>
+    <text x="0" y="38" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="800" fill="#e8c574">GEP Worldwide</text>
     <text x="0" y="56" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#e2e8f0">$50M+ ARR · 99.9% SLA</text>
-    <text x="0" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#67e8f9">India &amp; US Eng Leader</text>
+    <text x="0" y="72" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" fill="#7dd3fc">India &amp; US Eng Leader</text>
   </g>
 </svg>
