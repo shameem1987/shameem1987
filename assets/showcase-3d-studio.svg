@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1729"/>
+      <stop offset="100%" stop-color="#070c17"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="#050811"/>
+
+  <!-- Card 1: 3D Portfolio & Studio (Cyan) -->
+  <g transform="translate(20, 22)">
+    <!-- 3D Extruded Shadow Depth -->
+    <rect x="8" y="10" width="272" height="270" rx="16" fill="#041926" stroke="#22d3ee" stroke-opacity="0.2"/>
+    <rect x="0" y="0" width="272" height="270" rx="16" fill="url(#cardBg)" stroke="#22d3ee" stroke-opacity="0.7" stroke-width="1.6"/>
+    <!-- 3D Mini Cube Icon -->
+    <g transform="translate(22, 22)">
+      <polygon points="24,0 48,12 24,24 0,12" fill="#22d3ee" fill-opacity="0.85"/>
+      <polygon points="0,12 24,24 24,48 0,36" fill="#0a66c2"/>
+      <polygon points="48,12 24,24 24,48 48,36" fill="#0891b2"/>
+    </g>
+    <rect x="158" y="24" width="92" height="22" rx="11" fill="#083344" stroke="#22d3ee" stroke-opacity="0.5"/>
+    <text x="204" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#67e8f9">360° WEBGL</text>
+    <text x="22" y="104" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="800" fill="#ffffff">3D Websites Studio</text>
+    <text x="22" y="128" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Bespoke interactive 3D worlds</text>
+    <text x="22" y="147" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">built for any business:</text>
+    <text x="22" y="176" font-family="Consolas, monospace" font-size="11.5" fill="#67e8f9">• 3D Product Configurators</text>
+    <text x="22" y="196" font-family="Consolas, monospace" font-size="11.5" fill="#67e8f9">• Real Estate Spatial Twins</text>
+    <text x="22" y="216" font-family="Consolas, monospace" font-size="11.5" fill="#67e8f9">• SaaS &amp; Brand Portals</text>
+    <rect x="22" y="234" width="228" height="22" rx="6" fill="#0f2942"/>
+    <text x="136" y="249" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#22d3ee">R3F · Three.js · GLSL · Draco</text>
+  </g>
+
+  <!-- Card 2: SwissUtils (Sapphire) -->
+  <g transform="translate(316, 22)">
+    <rect x="8" y="10" width="272" height="270" rx="16" fill="#07152e" stroke="#0a66c2" stroke-opacity="0.25"/>
+    <rect x="0" y="0" width="272" height="270" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.6"/>
+    <g transform="translate(22, 22)">
+      <polygon points="24,0 44,14 36,42 12,42 4,14" fill="#0a66c2" fill-opacity="0.5" stroke="#60a5fa" stroke-width="1.8"/>
+      <circle cx="24" cy="22" r="6" fill="#38bdf8" filter="url(#softGlow)">
+        <animate attributeName="r" values="5;7.5;5" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <rect x="158" y="24" width="92" height="22" rx="11" fill="#0c264a" stroke="#60a5fa" stroke-opacity="0.5"/>
+    <text x="204" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#93c5fd">100+ TOOLS</text>
+    <text x="22" y="104" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="800" fill="#ffffff">SwissUtils Platform</text>
+    <text x="22" y="128" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">AI-powered productivity suite</text>
+    <text x="22" y="147" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">engineered for real workflows:</text>
+    <text x="22" y="176" font-family="Consolas, monospace" font-size="11.5" fill="#93c5fd">• 100+ Developer Utilities</text>
+    <text x="22" y="196" font-family="Consolas, monospace" font-size="11.5" fill="#93c5fd">• Intelligent Automations</text>
+    <text x="22" y="216" font-family="Consolas, monospace" font-size="11.5" fill="#93c5fd">• Live @ swissutils.com</text>
+    <rect x="22" y="234" width="228" height="22" rx="6" fill="#0f2347"/>
+    <text x="136" y="249" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#60a5fa">AI SaaS · DevTools · Next.js</text>
+  </g>
+
+  <!-- Card 3: Self-Healing Playwright Agent (Emerald) -->
+  <g transform="translate(612, 22)">
+    <rect x="8" y="10" width="272" height="270" rx="16" fill="#051f18" stroke="#10b981" stroke-opacity="0.25"/>
+    <rect x="0" y="0" width="272" height="270" rx="16" fill="url(#cardBg)" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.6"/>
+    <g transform="translate(22, 24)">
+      <circle cx="10" cy="20" r="6" fill="#f59e0b"/>
+      <line x1="16" y1="20" x2="32" y2="10" stroke="#34d399" stroke-width="1.6"/>
+      <line x1="16" y1="20" x2="32" y2="30" stroke="#34d399" stroke-width="1.6"/>
+      <circle cx="36" cy="10" r="6" fill="#22d3ee"/>
+      <circle cx="36" cy="30" r="6" fill="#10b981" filter="url(#softGlow)"/>
+    </g>
+    <rect x="150" y="24" width="100" height="22" rx="11" fill="#063727" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="200" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#6ee7b7">-40% EFFORT</text>
+    <text x="22" y="104" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="800" fill="#ffffff">Self-Healing QA Agent</text>
+    <text x="22" y="128" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Agentic Playwright automation</text>
+    <text x="22" y="147" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">built for enterprise scale:</text>
+    <text x="22" y="176" font-family="Consolas, monospace" font-size="11.5" fill="#6ee7b7">• LangChain + LangGraph</text>
+    <text x="22" y="196" font-family="Consolas, monospace" font-size="11.5" fill="#6ee7b7">• RAG Selector Recovery</text>
+    <text x="22" y="216" font-family="Consolas, monospace" font-size="11.5" fill="#6ee7b7">• 20k+ Cloud Workloads</text>
+    <rect x="22" y="234" width="228" height="22" rx="6" fill="#082e23"/>
+    <text x="136" y="249" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#34d399">Agentic AI · RAG · Playwright</text>
+  </g>
+
+  <!-- Card 4: AI Engineering Lead Playbook (Violet) -->
+  <g transform="translate(908, 22)">
+    <rect x="8" y="10" width="272" height="270" rx="16" fill="#170b2e" stroke="#8b5cf6" stroke-opacity="0.25"/>
+    <rect x="0" y="0" width="272" height="270" rx="16" fill="url(#cardBg)" stroke="#8b5cf6" stroke-opacity="0.7" stroke-width="1.6"/>
+    <!-- 3D Book Geometry -->
+    <g transform="translate(24, 20)">
+      <polygon points="6,4 36,0 36,42 6,46" fill="#4c1d95" stroke="#a78bfa" stroke-width="1.5"/>
+      <polygon points="36,0 44,4 44,46 36,42" fill="#e2e8f0"/>
+      <line x1="12" y1="14" x2="30" y2="12" stroke="#22d3ee" stroke-width="2"/>
+      <line x1="12" y1="22" x2="28" y2="20" stroke="#c4b5fd" stroke-width="1.5"/>
+    </g>
+    <rect x="150" y="24" width="100" height="22" rx="11" fill="#231247" stroke="#a78bfa" stroke-opacity="0.5"/>
+    <text x="200" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="10.5" font-weight="700" fill="#ddd6fe">+30% SDLC</text>
+    <text x="22" y="104" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="800" fill="#ffffff">AI Lead Playbook</text>
+    <text x="22" y="128" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Published framework for</text>
+    <text x="22" y="147" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">AI-native engineering orgs:</text>
+    <text x="22" y="176" font-family="Consolas, monospace" font-size="11.5" fill="#ddd6fe">• Claude Code, GPT-5, Gemini</text>
+    <text x="22" y="196" font-family="Consolas, monospace" font-size="11.5" fill="#ddd6fe">• 80 Hours/Week Saved</text>
+    <text x="22" y="216" font-family="Consolas, monospace" font-size="11.5" fill="#ddd6fe">• -30% Sprint Slippage</text>
+    <rect x="22" y="234" width="228" height="22" rx="6" fill="#211240"/>
+    <text x="136" y="249" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#c4b5fd">Leadership · Evals · Governance</text>
+  </g>
+</svg>
