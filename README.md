@@ -25,7 +25,7 @@
 
 ## ✦ Bespoke 3D Websites Built For Any Business
 
-> **I design and engineer 60 FPS interactive WebGL / Three.js worlds** that turn ordinary websites into unforgettable spatial experiences — combining architectural luxury, real-time shaders, and enterprise-grade performance.
+> **I design and engineer smooth interactive WebGL / Three.js worlds** that turn ordinary websites into unforgettable spatial experiences — featuring **unrestricted 360° Orbit**, **dual-sided procedural WebGL monitors**, **real-time product configurators**, and an **AI Concierge camera**.
 
 <div align="center">
   <a href="https://shameem-3d-portfolio.vercel.app">
@@ -83,7 +83,14 @@ Explore production-focused architectures, agentic frameworks, and engineering go
 </table>
 
 <p align="center">
-  Also check out <a href="https://swissutils.com/"><b>SwissUtils.com</b></a> (100+ AI Developer Productivity Tools) &amp; <a href="https://github.com/shameem1987/architecture-knowledge-agent"><b>architecture-knowledge-agent</b></a> (cited ADR Q&amp;A with abstention &amp; evals).
+  <b>Domain Vertical AI Agents:</b>
+  <a href="https://github.com/shameem1987/supply-chain-anomaly-agent">Supply Chain Anomaly</a> ·
+  <a href="https://github.com/shameem1987/shelf-availability-agent">Retail Shelf Availability</a> ·
+  <a href="https://github.com/shameem1987/inventory-replenishment-agent">Inventory Replenishment</a> ·
+  <a href="https://github.com/shameem1987/hospital-capacity-agent">Hospital Capacity</a> ·
+  <a href="https://github.com/shameem1987/atc-conflict-detection-agent">ATC Conflict Detection</a>
+  <br/>
+  Also explore <a href="https://swissutils.com/"><b>SwissUtils.com</b></a> (100+ AI Developer Tools) &amp; <a href="https://github.com/shameem1987/architecture-knowledge-agent"><b>architecture-knowledge-agent</b></a> (cited ADR Q&amp;A with abstention &amp; evals).
 </p>
 
 ---
@@ -117,8 +124,9 @@ Explore production-focused architectures, agentic frameworks, and engineering go
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=shameem1987&show_icons=true&count_private=true&bg_color=050812&title_color=E8C574&icon_color=38BDF8&text_color=E2E8F0&border_color=1E2D48" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shameem1987&layout=compact&bg_color=050812&title_color=E8C574&text_color=E2E8F0&border_color=1E2D48" />
+<a href="https://shameem-3d-portfolio.vercel.app">
+  <img src="./assets/github-telemetry-summary.svg" alt="Shameem Akhtar — 22 Public Repos, $50M+ ARR Enterprise Impact, Python/TS/C#, Three.js + R3F" width="100%" />
+</a>
 
 <br/>
 

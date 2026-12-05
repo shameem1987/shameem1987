@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="telBg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050812"/>
+      <stop offset="50%" stop-color="#0a152a"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" rx="18" fill="url(#telBg)" stroke="#1e2d48" stroke-width="1.5"/>
+  <text x="600" y="34" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2" fill="#e8c574">ENGINEERING SNAPSHOT  ·  22 PUBLIC OPEN-SOURCE AI &amp; ARCHITECTURE REPOSITORIES</text>
+
+  <!-- Card 1: Public Repos -->
+  <g transform="translate(36, 56)">
+    <rect width="264" height="134" rx="12" fill="#071222" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <text x="20" y="32" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#94a3b8">OPEN-SOURCE SUITE</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#22d3ee">22 Repos</text>
+    <text x="20" y="106" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">Agentic AI · Evals · FinOps</text>
+  </g>
+
+  <!-- Card 2: Platform Scale -->
+  <g transform="translate(324, 56)">
+    <rect width="264" height="134" rx="12" fill="#071222" stroke="#e8c574" stroke-opacity="0.4"/>
+    <text x="20" y="32" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#94a3b8">ENTERPRISE IMPACT</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#e8c574">$50M+ ARR</text>
+    <text x="20" y="106" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">16+ Yrs · 99.9% Production SLA</text>
+  </g>
+
+  <!-- Card 3: Core Stack -->
+  <g transform="translate(612, 56)">
+    <rect width="264" height="134" rx="12" fill="#071222" stroke="#10b981" stroke-opacity="0.4"/>
+    <text x="20" y="32" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#94a3b8">AI &amp; CLOUD STACK</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#34d399">Python · TS · C#</text>
+    <text x="20" y="106" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">LangGraph · RAG · Azure · Kafka</text>
+  </g>
+
+  <!-- Card 4: 3D Web Studio -->
+  <g transform="translate(900, 56)">
+    <rect width="264" height="134" rx="12" fill="#071222" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="20" y="32" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#94a3b8">3D WEBGL STUDIO</text>
+    <text x="20" y="76" font-family="Segoe UI, sans-serif" font-size="26" font-weight="800" fill="#c4b5fd">Three.js + R3F</text>
+    <text x="20" y="106" font-family="Consolas, monospace" font-size="11" fill="#cbd5e1">Next.js 15 · GLSL · Configurators</text>
+  </g>
+</svg>
